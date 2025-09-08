@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin\\Release\\net8.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/8166bf4d-5ebe-4f2b-95e1-1d7367a35476/resourceGroups/az900-poc-rg/providers/Microsoft.Web/sites/az900poc-api"
+}
